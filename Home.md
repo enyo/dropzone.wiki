@@ -1,1 +1,0 @@
-I'm using this wiki to post examples on how to use Dropzone.
