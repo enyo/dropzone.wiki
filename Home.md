@@ -1,1 +1,1 @@
-Welcome to the dropzone wiki!
+I'm using this wiki to post examples on how to use Dropzone.
