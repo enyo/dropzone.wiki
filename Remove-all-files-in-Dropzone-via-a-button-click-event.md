@@ -1,4 +1,4 @@
-** This tip is based on jQuery **
+** This tip is based on jQuery but can easily be adapted to the library of your choice **
 
 ```html
 <form id="myDropzone" class="dropzone">
