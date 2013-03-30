@@ -23,6 +23,7 @@ $(document).ready(function() {
         for (var i = $numOfFiles - 1; i >= 0; i--) {
             myDropzone.removeFile(myDropzone.files[i]);
         }
+        this.element.appendChild(createElement("<div class=\"default message\"><span>" + this.options.dictDefaultMessage + "</span></div>"));  <!-- show default message in dropzone -->
     });
 });
 
