@@ -17,7 +17,7 @@ $(document).ready(function() {
         maxFilesize: 2 // MB
     };
 
-    $('#btnClearDropzone').click(function(e) {
+    $('#btnClearDropzone').click(function() {
         var myDropzone = Dropzone.forElement("#myDropzone");
         $numOfFiles = myDropzone.files.length;
         for (var i = $numOfFiles - 1; i >= 0; i--) {
