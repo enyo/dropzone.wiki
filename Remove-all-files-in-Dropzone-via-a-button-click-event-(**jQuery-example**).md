@@ -2,7 +2,7 @@
 
 ```html
 <form id="myDropzone" class="dropzone">
-<input type="hidden" name="albumID" value="1" /> <!-- this just shows you how you can submit hidden form values -->
+<input type="hidden" name="albumID" value="1" /> <!-- this just shows how you can submit hidden form values -->
 </form>
 
 <button id="btnClearDropzone">Clear Dropzone</button>
