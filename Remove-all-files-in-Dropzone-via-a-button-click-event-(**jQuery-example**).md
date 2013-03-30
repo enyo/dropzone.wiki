@@ -12,7 +12,7 @@
 $(document).ready(function() {
 
     Dropzone.options.myDropzone = {
-        url: 'dropzoneUploadResized.php', 
+        url: 'dropzoneUploadProcessing.php', 
         paramName: "file", // The name that will be used to transfer the file
         maxFilesize: 2 // MB
     };
