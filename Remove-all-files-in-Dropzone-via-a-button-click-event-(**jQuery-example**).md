@@ -1,0 +1,30 @@
+** This tip is based on jQuery **
+
+```html
+<form id="myDropzone" class="dropzone">
+<input type="hidden" name="albumID" value="1" />
+</form>
+
+<button id="btnClearDropzone">Clear Dropzone</button>
+
+<script language="javascript">
+
+$(document).ready(function() {
+
+    Dropzone.options.myDropzone = {
+        url: 'dropzoneUploadResized.php', 
+        paramName: "file", // The name that will be used to transfer the file
+        maxFilesize: 2 // MB
+    };
+
+    $('#btnClearDropzone').click(function(e) {
+        var myDropzone = Dropzone.forElement("#myDropzone");
+        $numOfFiles = myDropzone.files.length;
+        for (var i = $numOfFiles - 1; i >= 0; i--) {
+            myDropzone.removeFile(myDropzone.files[i]);
+        }
+    });
+});
+
+</script>
+```
