@@ -21,10 +21,8 @@
 
       // Setup the observer for the button.
       document.querySelector("button#clear-dropzone").addEventObserver("click", function() {
-        // Using _this here, because this doesn't point to the dropzone anymore
-        for (var i = 0; i < _this.files.length; i++) {
-          _this.removeFile(files[i]);
-        }
+        // Using "_this" here, because "this" doesn't point to the dropzone anymore
+        _this.removeAllFiles();
       });
     }
   };
