@@ -27,4 +27,4 @@ so the previews are formatted correctly.
 
 ```
 
-
+For a live example, please visit this url: http://www.dropzonejs.com/demos/full-page-dropzone.html
