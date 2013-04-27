@@ -2,7 +2,7 @@ This FAQ is a work in progress. Please bear with me.
 
 * * *
 
-> I get the error "Dropzone already attached." when creating the Dropzone.
+# I get the error "Dropzone already attached." when creating the Dropzone.
 
 This is most likely due to the **autoDiscover** feature of Dropzone.
 
@@ -14,9 +14,8 @@ So you can either:
 2. Turn off autoDiscover of specific elements like this: `Dropzone.options.myAwesomeDropzone = false;`
 
 
-* * *
 
-> I want to display additional information after a file uploaded.
+# I want to display additional information after a file uploaded.
 
 To use the information sent back from the server, use the `success` event, like this:
 
