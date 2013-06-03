@@ -15,7 +15,7 @@ So you can either:
 
 
 
-### How to submit additional data along the file upload
+### How to submit additional data along the file upload?
 
 If your Dropzone element is a `<form>` element, all hidden input fields will automatically be submitted as POST data along with the file upload.
 
