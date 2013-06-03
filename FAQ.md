@@ -2,7 +2,7 @@ This FAQ is a work in progress. Please bear with me.
 
 * * *
 
-# I get the error "Dropzone already attached." when creating the Dropzone.
+### I get the error "Dropzone already attached." when creating the Dropzone.
 
 This is most likely due to the **autoDiscover** feature of Dropzone.
 
@@ -15,7 +15,7 @@ So you can either:
 
 
 
-# Submit additional data along the file upload
+### How to submit additional data along the file upload
 
 If your Dropzone element is a `<form>` element, all hidden input fields will automatically be submitted as POST data along with the file upload.
 
@@ -28,7 +28,7 @@ Example:
 ```
 
 
-# I want to display additional information after a file uploaded.
+### I want to display additional information after a file uploaded.
 
 To use the information sent back from the server, use the `success` event, like this:
 
