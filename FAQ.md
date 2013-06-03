@@ -15,6 +15,19 @@ So you can either:
 
 
 
+# Submit additional data along the file upload
+
+If your Dropzone element is a `<form>` element, all hidden input fields will automatically be submitted as POST data along with the file upload.
+
+Example:
+
+```html
+<form action="/" class="dropzone">
+  <input type="hidden" name="additionaldata" value="1" />
+</form>
+```
+
+
 # I want to display additional information after a file uploaded.
 
 To use the information sent back from the server, use the `success` event, like this:
