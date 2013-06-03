@@ -26,7 +26,7 @@ Example:
   <input type="hidden" name="additionaldata" value="1" />
 
   <!-- If you want control over the fallback form, just add it here: -->
-  <div class="fallback">
+  <div class="fallback"> <!-- This div will be removed if the fallback is not necessary -->
     <input type="file" name="youfilename" />
     etc...
   </div>
