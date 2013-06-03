@@ -24,6 +24,12 @@ Example:
 ```html
 <form action="/" class="dropzone">
   <input type="hidden" name="additionaldata" value="1" />
+
+  <!-- If you want control over the fallback form, just add it here: -->
+  <div class="fallback">
+    <input type="file" name="youfilename" />
+    etc...
+  </div>
 </form>
 ```
 
