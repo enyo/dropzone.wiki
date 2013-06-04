@@ -14,6 +14,21 @@ So you can either:
 2. Turn off autoDiscover of specific elements like this: `Dropzone.options.myAwesomeDropzone = false;`
 
 
+### How to get notified when all files finished uploading?
+
+At the moment there isn't a single event to do that, but you can listen to the `complete` event, which fires every time a file completed uploading, and see if there are still files in the queue or being processed.
+
+```js
+Dropzone.options.myDrop = {
+  init: function() {
+    this.on("complete", function() {
+      if (this.filesQueue.length == 0 && this.filesProcessing.length == 0) {
+        // File finished uploading, and there aren't any left in the queue.
+      }
+    });
+  }
+};
+```
 
 ### How to submit additional data along the file upload?
 
