@@ -1,3 +1,5 @@
+[Home](/enyo/dropzone/wiki)
+
 **FAQ**
 
 - [Dropzone already attached](/enyo/dropzone/wiki/FAQ#i-get-the-error-dropzone-already-attached-when-creating-the-dropzone)
