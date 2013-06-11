@@ -30,6 +30,43 @@ Dropzone.options.myDrop = {
 };
 ```
 
+### How to add a button to remove to each file preview?
+
+If you want to add a button to each file preview to remove the file, you can do so like this:
+
+```html
+<form action="/target-url" id="my-dropzone" class="dropzone"></form>
+
+<script>
+  // myDropzone is the configuration for the element that has an id attribute
+  // with the value my-dropzone (or myDropzone)
+  Dropzone.options.myDropzone = {
+    this.on("addedfile", function(file) {
+
+      // Create the remove button
+      var removeButton = Dropzone.createElement("<button>Remove file</button>");
+      
+
+      // Capture the Dropzone instance as closure.
+      var _this = this;
+
+      // Listen to the click event
+      removeButton.addEventListener("click", function(e) {
+        // Make sure the button click doesn't submit the form:
+        e.preventDefault();
+
+        // Remove the file preview.
+        _this.removeFile(file);
+        // If you want to the delete the file on the server as well, you can do the AJAX request here.
+      });
+
+      // Add the button to the file preview element.
+      file.previewElement.appendChild(removeButton);
+    });
+  };
+</script>
+```
+
 ### How to submit additional data along the file upload?
 
 If your Dropzone element is a `<form>` element, all hidden input fields will automatically be submitted as POST data along with the file upload.
