@@ -57,7 +57,8 @@ If you want to add a button to each file preview to remove the file, you can do 
 
         // Remove the file preview.
         _this.removeFile(file);
-        // If you want to the delete the file on the server as well, you can do the AJAX request here.
+        // If you want to the delete the file on the server as well,
+        // you can do the AJAX request here.
       });
 
       // Add the button to the file preview element.
