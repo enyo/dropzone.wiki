@@ -41,29 +41,31 @@ If you want to add a button to each file preview to remove the file, you can do 
   // myDropzone is the configuration for the element that has an id attribute
   // with the value my-dropzone (or myDropzone)
   Dropzone.options.myDropzone = {
-    this.on("addedfile", function(file) {
+    init: function() {
+      this.on("addedfile", function(file) {
 
-      // Create the remove button
-      var removeButton = Dropzone.createElement("<button>Remove file</button>");
-      
+        // Create the remove button
+        var removeButton = Dropzone.createElement("<button>Remove file</button>");
+        
 
-      // Capture the Dropzone instance as closure.
-      var _this = this;
+        // Capture the Dropzone instance as closure.
+        var _this = this;
 
-      // Listen to the click event
-      removeButton.addEventListener("click", function(e) {
-        // Make sure the button click doesn't submit the form:
-        e.preventDefault();
+        // Listen to the click event
+        removeButton.addEventListener("click", function(e) {
+          // Make sure the button click doesn't submit the form:
+          e.preventDefault();
 
-        // Remove the file preview.
-        _this.removeFile(file);
-        // If you want to the delete the file on the server as well,
-        // you can do the AJAX request here.
+          // Remove the file preview.
+          _this.removeFile(file);
+          // If you want to the delete the file on the server as well,
+          // you can do the AJAX request here.
+        });
+
+        // Add the button to the file preview element.
+        file.previewElement.appendChild(removeButton);
       });
-
-      // Add the button to the file preview element.
-      file.previewElement.appendChild(removeButton);
-    });
+    }
   };
 </script>
 ```
