@@ -1,7 +1,6 @@
-
-<div align="center">
+<h1 align="center">
   <img alt="Dropzone logo" src="http://www.dropzonejs.com/images/logo.png" />
-</div>
+</h1>
 
 This wiki is active, and used to provide additional resources that potentially change fast, and can be user maintained.
 
