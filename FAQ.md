@@ -40,7 +40,7 @@ Dropzone will then know that the file upload was invalid, and will display the r
 
 In most frameworks those error codes are generated automatically when you send back an error to the client. In PHP (for example) you can set it with the `header` command.
 
-### How to add a button to remove to each file preview?
+### How to add a button to remove each file preview?
 
 If you want to add a button to each file preview to remove the file, you can do so like this:
 
