@@ -30,6 +30,14 @@ Dropzone.options.myDrop = {
 };
 ```
 
+### How to show an error returned by the server?
+
+Very often you have to do some verification on the server to check if the file is actually valid. If you want Dropzone to display any error encountered on the server, all you have to do, is send back a proper [HTTP status code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.4) in the range of 400 - 500.
+
+Dropzone will then know that the file upload was invalid, and will display the returned text as error message.
+
+In most frameworks those error codes are generated automatically when you send back an error to the client. In PHP (for example) you can set it with the `header` command.
+
 ### How to add a button to remove to each file preview?
 
 If you want to add a button to each file preview to remove the file, you can do so like this:
