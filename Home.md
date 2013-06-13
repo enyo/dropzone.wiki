@@ -4,4 +4,4 @@ This wiki is active, and used to provide additional resources that potentially c
 
 The detailed documentation is on the [official Dropzone website](http://www.dropzonejs.com).
 
-Please use the sidebar to navigate.
+If you still have questions, please [post a Github issue](https://github.com/enyo/dropzone/issues/new). This way other people can help or benefit from your question (and I won't just overlook it in my inbox).
