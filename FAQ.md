@@ -13,6 +13,8 @@ So you can either:
 1. Turn off autoDiscover globally like this: `Dropzone.autoDiscover = false;`, or
 2. Turn off autoDiscover of specific elements like this: `Dropzone.options.myAwesomeDropzone = false;`
 
+> You don't have to create an instance of Dropzone programmatically in most situations! It's recommended
+> to leave **autoDiscover** enabled, and configure your Dropzone in the `init` option of your configuration.
 
 ### How to get notified when all files finished uploading?
 
