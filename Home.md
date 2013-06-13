@@ -1,4 +1,7 @@
-![Dropzone Logo](http://www.dropzonejs.com/images/logo.png)
+
+<div align="center">
+  <img alt="Dropzone logo" src="http://www.dropzonejs.com/images/logo.png" />
+</div>
 
 This wiki is active, and used to provide additional resources that potentially change fast, and can be user maintained.
 
