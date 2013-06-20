@@ -42,7 +42,11 @@ In most frameworks those error codes are generated automatically when you send b
 
 ### How to add a button to remove each file preview?
 
-If you want to add a button to each file preview to remove the file, you can do so like this:
+Starting with Dropzone version 3.5.0, there is an option that will handle all this for you: `addRemoveLinks`. This will add an `<a class="dz-remove">Remove file</a>` element to the file preview that will remove the file, and it will change to *Cancel upload* if the file is currently being uploaded (this will trigger a confirmation dialog).
+
+You can change those sentences with the `dictRemoveFile`, `dictCancelUpload` and `dictCancelUploadConfirmation` options.
+
+If you still want to create the button yourself, you can do so like this:
 
 ```html
 <form action="/target-url" id="my-dropzone" class="dropzone"></form>
@@ -65,6 +69,7 @@ If you want to add a button to each file preview to remove the file, you can do 
         removeButton.addEventListener("click", function(e) {
           // Make sure the button click doesn't submit the form:
           e.preventDefault();
+          e.stopPropagation();
 
           // Remove the file preview.
           _this.removeFile(file);
