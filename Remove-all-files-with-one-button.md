@@ -1,3 +1,5 @@
+This tutorial shows you how to create a button that will remove all files from a dropzone.
+
 ```html
 <form id="my-dropzone" action="/target-url" class="dropzone"></form>
 
