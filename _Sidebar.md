@@ -5,7 +5,7 @@
 - [Dropzone already attached](/enyo/dropzone/wiki/FAQ#i-get-the-error-dropzone-already-attached-when-creating-the-dropzone)
 - [Show error returned by server](/enyo/dropzone/wiki/FAQ#how-to-show-an-error-returned-by-the-server)
 - [Notification when all files finished uploading](/enyo/dropzone/wiki/FAQ#how-to-get-notified-when-all-files-finished-uploading)
-- [Add button to remove file preview](/enyo/dropzone/wiki/FAQ#how-to-add-a-button-to-remove-to-each-file-preview)
+- [Add button to remove file preview](/enyo/dropzone/wiki/FAQ#how-to-add-a-button-to-remove-each-file-preview)
 - [Submit additional data](/enyo/dropzone/wiki/FAQ#how-to-submit-additional-data-along-the-file-upload)
 - [Show info after file uploaded](/enyo/dropzone/wiki/FAQ#i-want-to-display-additional-information-after-a-file-uploaded)
 
