@@ -118,3 +118,4 @@ Dropzone.options.myDropzone = {
   }
 };
 ```
+Can you please let me know the that i wanna to upload file of larger size more 100 mb how can i do that? 
