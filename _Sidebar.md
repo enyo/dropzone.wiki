@@ -14,6 +14,7 @@
 
 **Tutorials**
 
+- [Upload all files with one button](/enyo/dropzone/wiki/Upload-all-files-with-a-button)
 - [Remove all files with one button](/enyo/dropzone/wiki/Remove-all-files-with-one-button)
 - [Make the whole body a dropzone](/enyo/dropzone/wiki/Make-the-whole-body-a-dropzone)
 - [Set upload URL dynamically](/enyo/dropzone/wiki/Set-URL-dynamically)
