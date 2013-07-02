@@ -18,7 +18,11 @@ So you can either:
 
 ### Why are large files not uploading?
 
-There is a `maxFileSize` option in Dropzone which defaults to `2` (MB). Increase this to upload files bigger than that. If your files upload fine but aren't stored on the server, then it's due to your server configuration. Most servers limit the file upload size as well. Please check with the appropriate documentation.
+There is a `maxFileSize` option in Dropzone which defaults to `256` (MB). Increase this to upload files bigger than that. If your files upload fine but aren't stored on the server, then it's due to your server configuration. Most servers limit the file upload size as well. Please check with the appropriate documentation.
+
+### Why are some image thumbnails not generated?
+
+There is a `maxThumbnailFilesize` option in Dropzone which defaults to `10` (MB) to prevent the browser from downsizing images that are too big. Increase this to create thumbnails of bigger files.
 
 ### How to get notified when all files finished uploading?
 

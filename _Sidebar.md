@@ -4,6 +4,7 @@
 
 - [Dropzone already attached](/enyo/dropzone/wiki/FAQ#i-get-the-error-dropzone-already-attached-when-creating-the-dropzone)
 - [Large files not uploading](/enyo/dropzone/wiki/FAQ#why-are-large-files-not-uploading)
+- [Some image thumbnails aren't generated](/enyo/dropzone/wiki/FAQ#why-are-some-image-thumbnails-not-generated)
 - [Show error returned by server](/enyo/dropzone/wiki/FAQ#how-to-show-an-error-returned-by-the-server)
 - [Notification when all files finished uploading](/enyo/dropzone/wiki/FAQ#how-to-get-notified-when-all-files-finished-uploading)
 - [Add button to remove file preview](/enyo/dropzone/wiki/FAQ#how-to-add-a-button-to-remove-each-file-preview)
