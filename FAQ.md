@@ -16,6 +16,10 @@ So you can either:
 > You don't have to create an instance of Dropzone programmatically in most situations! It's recommended
 > to leave **autoDiscover** enabled, and configure your Dropzone in the `init` option of your configuration.
 
+### Why are large files not uploading?
+
+There is a `maxFileSize` option in Dropzone which defaults to `2` (MB). Increase this to upload files bigger than that. If your files upload fine but aren't stored on the server, then it's due to your server configuration. Most servers limit the file upload size as well. Please check with the appropriate documentation.
+
 ### How to get notified when all files finished uploading?
 
 At the moment there isn't a single event to do that, but you can listen to the `complete` event, which fires every time a file completed uploading, and see if there are still files in the queue or being processed.
@@ -118,4 +122,3 @@ Dropzone.options.myDropzone = {
   }
 };
 ```
-### Can you please let me know that i wanna to upload file of larger size more 100 mb how can i do that? 
