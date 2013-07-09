@@ -126,3 +126,20 @@ Dropzone.options.myDropzone = {
   }
 };
 ```
+
+### How to show files already stored on server
+
+Although there's no builtin functionality to do that, you can use Dropzone's default event handlers to your advantage.
+
+The concept is, to create a *mock* file, and call the event handlers `addedfile` and `thumbnail` to draw the preview.
+
+```js
+// Create the mock file:
+var mockFile = { name: "Filename", size: 12345 };
+
+// Call the default addedfile event handler
+myDropzone.options.addedfile.call(myDropzone, mockFile);
+
+// And optionally show the thumbnail of the file:
+myDropzone.options. thumbnail.call(myDropzone, mockFile, "/image/url");
+```

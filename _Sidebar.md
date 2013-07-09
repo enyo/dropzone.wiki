@@ -10,6 +10,7 @@
 - [Add button to remove file preview](/enyo/dropzone/wiki/FAQ#how-to-add-a-button-to-remove-each-file-preview)
 - [Submit additional data](/enyo/dropzone/wiki/FAQ#how-to-submit-additional-data-along-the-file-upload)
 - [Show info after file uploaded](/enyo/dropzone/wiki/FAQ#i-want-to-display-additional-information-after-a-file-uploaded)
+- [Show files already on server](/enyo/dropzone/wiki/FAQ#how-to-show-files-already-stored-on-server)
 
 
 **Tutorials**
