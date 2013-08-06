@@ -159,3 +159,12 @@ Dropzone.confirm = function(question, accepted, rejected) {
   // sure that rejected is actually defined!
 };
 ```
+
+
+### How can I limit the number of files
+
+You're in luck! Starting with `3.7.0` Dropzone supports the `maxFiles` option. Simply set it to the desired quantity and you're good to go. If you don't want the rejected files to be viewed, simply register for the `maxfilesexceeded` event, and remove the file immediately:
+
+```js
+myDropzone.on("maxfilesexceeded", function(file) { this.removeFile(file); });
+```
