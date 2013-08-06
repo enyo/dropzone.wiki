@@ -143,3 +143,18 @@ myDropzone.options.addedfile.call(myDropzone, mockFile);
 // And optionally show the thumbnail of the file:
 myDropzone.options. thumbnail.call(myDropzone, mockFile, "/image/url");
 ```
+
+### Use own `confirm` implementation
+
+If you are unhappy with the way Dropzone asks a user if she wants to cancel or remove a file, and want to use some other way (e.g.: bootstrap's modal), you can simply overwrite the `Dropzone.confirm` function.
+
+```js
+// accepted and rejected are functions to be called whenever the user response has been received.
+// rejected is not mandatory! So make sure to check if it exists before calling it. Do nothing if it
+// doesn't.
+Dropzone.confirm = function(question, accepted, rejected) {
+  // Do your thing, ask the user for confirmation or rejection, and call
+  // accepted() if the user accepts, or rejected() otherwise. Make
+  // sure that rejected is actually defined!
+};
+```
