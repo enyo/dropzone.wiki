@@ -21,6 +21,7 @@
 - [Remove all files with one button](/enyo/dropzone/wiki/Remove-all-files-with-one-button)
 - [Make the whole body a dropzone](/enyo/dropzone/wiki/Make-the-whole-body-a-dropzone)
 - [Set upload URL dynamically](/enyo/dropzone/wiki/Set-URL-dynamically)
+- [Combine normal form with Dropzone](/enyo/dropzone/wiki/Combine-normal-form-with-Dropzone)
 
 
 [Showcase](/enyo/dropzone/wiki/Showcase)
