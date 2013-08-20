@@ -141,7 +141,12 @@ var mockFile = { name: "Filename", size: 12345 };
 myDropzone.options.addedfile.call(myDropzone, mockFile);
 
 // And optionally show the thumbnail of the file:
-myDropzone.options. thumbnail.call(myDropzone, mockFile, "/image/url");
+myDropzone.options.thumbnail.call(myDropzone, mockFile, "/image/url");
+
+// If you use the maxFiles option, make sure you adjust it to the
+// correct amount:
+var existingFileCount = 1; // The number of files already uploaded
+myDropzone.options.maxFiles = myDropzone.options.maxFiles - existingFileCount;
 ```
 
 ### Use own `confirm` implementation
