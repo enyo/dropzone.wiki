@@ -138,10 +138,10 @@ The concept is, to create a *mock* file, and call the event handlers `addedfile`
 var mockFile = { name: "Filename", size: 12345 };
 
 // Call the default addedfile event handler
-myDropzone.options.addedfile.call(myDropzone, mockFile);
+myDropzone.emit("addedfile", mockFile);
 
 // And optionally show the thumbnail of the file:
-myDropzone.options.thumbnail.call(myDropzone, mockFile, "/image/url");
+myDropzone.emit("thumbnail", mockFile, "/image/url");
 
 // If you use the maxFiles option, make sure you adjust it to the
 // correct amount:
