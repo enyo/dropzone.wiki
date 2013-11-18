@@ -173,3 +173,21 @@ You're in luck! Starting with `3.7.0` Dropzone supports the `maxFiles` option. S
 ```js
 myDropzone.on("maxfilesexceeded", function(file) { this.removeFile(file); });
 ```
+
+
+### Provide a thumbnail for files
+
+If you want to provide a thumbnail for files other than images, you can, by emitting the `thumbnail` event yourself.
+
+```js
+myDropzone.on("addedfile", function(file) {
+  if (!file.type.match(/image.*/)) {
+    // This is not an image, so Dropzone doesn't create a thumbnail.
+    // Set a default thumbnail:
+    myDropzone.emit("thumbnail", file, "http://path/to/image");
+
+    // You could of course generate another image yourself here,
+    // and set it as a data url.
+  }
+});
+```
