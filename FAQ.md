@@ -32,7 +32,7 @@ At the moment there isn't a single event to do that, but you can listen to the `
 Dropzone.options.myDrop = {
   init: function() {
     this.on("complete", function() {
-      if (this.filesQueue.length == 0 && this.filesProcessing.length == 0) {
+      if (this.getQueuedFiles().length == 0 && this.getUploadingFiles().length == 0) {
         // File finished uploading, and there aren't any left in the queue.
       }
     });
