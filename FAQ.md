@@ -44,9 +44,11 @@ Dropzone.options.myDrop = {
 
 Very often you have to do some verification on the server to check if the file is actually valid. If you want Dropzone to display any error encountered on the server, all you have to do, is send back a proper [HTTP status code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html#sec10.4) in the range of 400 - 500.
 
+In most frameworks those error codes are generated automatically when you send back an error to the client. In PHP (for example) you can set it with the `header` command.
+
 Dropzone will then know that the file upload was invalid, and will display the returned text as error message.
 
-In most frameworks those error codes are generated automatically when you send back an error to the client. In PHP (for example) you can set it with the `header` command.
+If the Content-Type of your response is `text/plain`, you can just return the text without any further markup. If the Content-Type is `application/json`, Dropzone will use the `error` property of the provided object. Eg.: `{ "error": "File could not be saved." }`
 
 ### How to add a button to remove each file preview?
 
