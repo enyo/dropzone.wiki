@@ -14,7 +14,7 @@
 - [Use own `confirm` implementation](/enyo/dropzone/wiki/FAQ#use-own-confirm-implementation)
 - [Limit the number of files](/enyo/dropzone/wiki/FAQ#how-can-i-limit-the-number-of-files)
 - [Provide a thumbnail for files](/enyo/dropzone/wiki/FAQ#provide-a-thumbnail-for-files)
-
+- [Reject images based on dimensions](/enyo/dropzone/wiki/FAQ#reject-images-based-on-image-dimensions)
 
 **Tutorials**
 

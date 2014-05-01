@@ -193,3 +193,42 @@ myDropzone.on("addedfile", function(file) {
   }
 });
 ```
+
+### Reject images based on image dimensions
+
+This is a bit tricky. The "problem" is, that the image dimensions are only known after the `thumbnail` event fired, which could potentially happen after the file already uploaded since thumbnail creation is queued.  
+That's why the `accept` function (which determines if the file should be rejected) is called before the dimensions are actually known. 
+Fortunately the accept function is asynchronous, and can "wait" for the thumbnail event. This is why you need to put the accept callback in the `file` object so you can reference it after the thumbnail has been generated:
+
+```js
+var maxImageWidth = 800,
+    maxImageHeight = 800;
+
+Dropzone.options.test = {
+
+  // Make sure only images are accepted
+  acceptedFiles: "image/*",
+
+  init: function() {
+    // Register for the thumbnail callback.
+    // When the thumbnail is created the image dimensions are set.
+    this.on("thumbnail", function(file) {
+      // Do the dimension checks you want to do
+      if (file.width > maxImageWidth || file.height > maxImageHeight) {
+        file.rejectDimensions()
+      }
+      else {
+        file.acceptDimensions();
+      }
+    });
+  },
+
+  // Instead of directly accepting / rejecting the file, setup two
+  // functions on the file that can be called later to accept / reject
+  // the file.
+  accept: function(file, done) {
+    file.acceptDimensions = done;
+    file.rejectDimensions = function() { done("Image dimensions invalid."); };
+  }
+};
+```
