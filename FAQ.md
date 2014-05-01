@@ -1,4 +1,4 @@
-This FAQ is a work in progress. Please bear with me.
+I try to keep this FAQ as complete as possible. If you think that there is something missing, please contact me.
 
 * * *
 
