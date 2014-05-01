@@ -228,10 +228,10 @@ Dropzone.options.myDropzone = {
   // the file.
   accept: function(file, done) {
     file.acceptDimensions = done;
-    file.rejectDimensions = function() { done("Image dimensions invalid."); };
-    // Of course you could also just put the `done` function in the file and
-    // call it either with or without error in the `thumbnail` event callback,
-    // but I think that this is cleaner.
+    file.rejectDimensions = function() { done("Invalid dimension."); };
+    // Of course you could also just put the `done` function in the file
+    // and call it either with or without error in the `thumbnail` event
+    // callback, but I think that this is cleaner.
   }
 };
 ```
