@@ -204,7 +204,7 @@ Fortunately the accept function is asynchronous, and can "wait" for the thumbnai
 var maxImageWidth = 800,
     maxImageHeight = 800;
 
-Dropzone.options.test = {
+Dropzone.options.myDropzone = {
 
   // Make sure only images are accepted
   acceptedFiles: "image/*",
@@ -229,6 +229,9 @@ Dropzone.options.test = {
   accept: function(file, done) {
     file.acceptDimensions = done;
     file.rejectDimensions = function() { done("Image dimensions invalid."); };
+    // Of course you could also just put the `done` function in the file and
+    // call it either with or without error in the `thumbnail` event callback,
+    // but I think that this is cleaner.
   }
 };
 ```
