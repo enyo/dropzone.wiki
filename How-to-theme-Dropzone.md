@@ -19,7 +19,9 @@ Now, if you change your `previewTemplate` so that it doesn't contain a `<img dat
 
 ```js
 new Dropzone("#drop", {
-  thumbnail: function(file, dataUrl) { /* do something else with the dataUrl */ }
+  thumbnail: function(file, dataUrl) {
+    /* do something else with the dataUrl */
+  }
 });
 ```
 
