@@ -8,7 +8,7 @@ Example:
 <script>
 Dropzone.options.myDropzone = {
   init: function() {
-    this.on("processingfile", function(file) {
+    this.on("processing", function(file) {
       this.options.url = "/some-other-url";
     });
   }
