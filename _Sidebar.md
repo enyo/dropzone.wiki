@@ -24,5 +24,3 @@
 - [Set upload URL dynamically](/enyo/dropzone/wiki/Set-URL-dynamically)
 - [Combine normal form with Dropzone](/enyo/dropzone/wiki/Combine-normal-form-with-Dropzone)
 - [How to theme Dropzone](/enyo/dropzone/wiki/How-to-theme-Dropzone)
-
-[Showcase](/enyo/dropzone/wiki/Showcase)
