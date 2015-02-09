@@ -135,6 +135,9 @@ myDropzone.emit("addedfile", mockFile);
 // And optionally show the thumbnail of the file:
 myDropzone.emit("thumbnail", mockFile, "/image/url");
 
+// Make sure that there is no progress bar, etc...
+myDropzone.emit("complete", mockFile);
+
 // If you use the maxFiles option, make sure you adjust it to the
 // correct amount:
 var existingFileCount = 1; // The number of files already uploaded
