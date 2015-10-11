@@ -1,6 +1,6 @@
 [Home](/enyo/dropzone/wiki)
 
-[Common issues](/enyo/dropzone/wiki/Common-Issues)
+[Common issues](/enyo/dropzone/wiki/Common-issues)
 
 [**FAQ**](/enyo/dropzone/wiki/FAQ)
 
