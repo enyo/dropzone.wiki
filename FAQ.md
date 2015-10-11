@@ -134,6 +134,10 @@ myDropzone.emit("addedfile", mockFile);
 
 // And optionally show the thumbnail of the file:
 myDropzone.emit("thumbnail", mockFile, "/image/url");
+// Or if the file on your server is not yet in the right
+// size, you can let Dropzone download and resize it
+// callback and crossOrigin are optional.
+myDropzone.createThumbnailFromUrl(file, imageUrl, callback, crossOrigin);
 
 // Make sure that there is no progress bar, etc...
 myDropzone.emit("complete", mockFile);
