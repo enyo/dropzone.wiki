@@ -119,6 +119,32 @@ Dropzone.options.myDropzone = {
 };
 ```
 
+### How to show an image created by the server after upload
+
+If your server generates an image (for example, you render a PDF on the server after upload), you can display that image easily once it uploads like this:
+
+Let's say your server responds with JSON like this:
+
+```json
+{ "imageUrl": "http://my.image/file.jpg" }
+```
+
+```
+Dropzone.options.myDropzone = {
+  init: function() {
+    this.on("success", function(file, serverResponse) {
+      // Called after the file successfully uploaded.
+
+      // If the image is already a thumbnail:
+      this.emit('thumbnail', file, serverResponse.imageUrl);
+
+      // If it needs resizing:
+      this.createThumbnailFromUrl(file, serverResponse.imageUrl);
+    });
+  }
+};
+```
+
 ### How to show files already stored on server
 
 Although there's no builtin functionality to do that, you can use Dropzone's default event handlers to your advantage.
