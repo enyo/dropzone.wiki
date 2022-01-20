@@ -1,6 +1,7 @@
-<img alt="Dropzone.js" src="http://www.dropzonejs.com/images/new-logo.svg" />
+If you're looking for FAQs, please refer to the [discussions](https://github.com/dropzone/dropzone/discussions/categories/q-a).
 
-This wiki is active, and used to provide additional resources that potentially change fast, and can be user maintained.
+## This wiki is kept for reference, but not updated anymore. Expect the solutions you find here not to work anymore.
+
 
 The detailed documentation is on the [official Dropzone website](http://www.dropzonejs.com).
 
